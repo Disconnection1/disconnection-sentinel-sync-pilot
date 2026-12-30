@@ -1,0 +1,15 @@
+{
+  "name": "disconnection-sentinel-sync-pilot",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
